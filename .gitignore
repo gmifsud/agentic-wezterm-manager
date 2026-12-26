@@ -93,3 +93,4 @@ typings/
 dist/
 dist-server/
 release/
+.vscode/
